@@ -1,4 +1,4 @@
-name: Planner
+name: planner
 version: 1.0.0
 description: "Autonomous Planner for hermes"
 hermes_requires: ">=0.12.0"
