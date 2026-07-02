@@ -1,6 +1,6 @@
-name: architect
-version: 1.0.2
-description: "Autonomous Architect for hermes"
+name: Planner
+version: 1.0.0
+description: "Autonomous Planner for hermes"
 hermes_requires: ">=0.12.0"
 author: "Eric Lafontaine"
 license: "MIT"
