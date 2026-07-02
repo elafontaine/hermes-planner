@@ -1,0 +1,6 @@
+name: architect
+version: 1.0.0
+description: "Autonomous Architect for hermes"
+hermes_requires: ">=0.12.0"
+author: "Eric Lafontaine"
+license: "MIT"
